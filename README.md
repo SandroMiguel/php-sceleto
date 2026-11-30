@@ -67,7 +67,7 @@ Files and folders overview.
 | **composer.lock**              | Composer lock file                                   |
 | **phpunit.xml.dist**           | PHPUnit configuration file                           |
 | **LICENSE**                    | License document                                     |
-| **CONTRIBUTING.md**            | Contributing guidelines                              |
+| **CONTRIBUTING.md**             | Contributing guidelines                              |
 | **README.md**                  | This document                                        |
 
 ## Getting Started
@@ -134,7 +134,7 @@ composer phpmetrics
 
 ### Run PHPStan Analysis
 
-For PHPStan analysis with level 7 on the source code in the `src/php` directory, use:
+For PHPStan analysis with level 7 on the source code in the `src/php` directory, use the following command:
 
 ```sh
 composer phpstan
@@ -177,6 +177,10 @@ To run PHPUnit tests and generate a coverage report in the `log/report` director
 ```sh
 composer test:coverage
 ```
+
+## TODO
+
+- [ ] Configure a Git `pre-push` hook to automatically run `composer test`, preventing pushes when tests fail. Include the hook in the template and document how to make it executable (for example, using `chmod +x .git/hooks/pre-push`).
 
 ## Credits
 
